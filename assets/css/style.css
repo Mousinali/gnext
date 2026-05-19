@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+  --primary-color: #FA1917;
+  --secondary-color: #353294;
+  --white-color: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* Slick Slider Equal Height Card Helper */
+.slick-equal-height .slick-track {
+  display: flex !important;
+}
+.slick-equal-height .slick-slide {
+  height: auto !important;
+  display: flex !important;
+}
+.slick-equal-height .slick-slide > div {
+  width: 100%;
+  display: flex;
+}
+
+/* Custom Slick Dots for Testimonials */
+.testi-slider .slick-dots {
+  bottom: -40px;
+}
+.testi-slider .slick-dots li {
+  margin: 0 2px;
+}
+.testi-slider .slick-dots li button:before {
+  font-size: 11px;
+  color: #E5E7EB;
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+.testi-slider .slick-dots li.slick-active button:before {
+  color: #FA1917;
+  opacity: 1;
+}
+
+@media (max-width: 1279px) {
+  .custom-overflow-hidden {
+    overflow: hidden !important;
+  }
+}
+
+/* Smooth FAQ Transition */
+.faq-content {
+  transition: max-height 0.3s ease-in-out !important;
+}
